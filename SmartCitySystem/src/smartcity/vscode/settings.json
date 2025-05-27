@@ -1,0 +1,7 @@
+{
+  "java.project.referencedLibraries": [
+    "lib/sqlite-jdbc-3.49.1.0.jar",
+      "lib/*.jar",
+    "lib/json-20230618.jar"
+  ]
+}
